@@ -7,6 +7,6 @@ export default defineConfig({
   test: {
     globals: true, // Allows using describe, it, expect without imports
     environment: 'jsdom', // Simulates a browser environment
-    setupFiles: './src/setupTests.js', // Path to your setup file
+    setupFiles: './src/setupTests.ts',
   },
 });
